@@ -4,6 +4,7 @@
   align-items: center;
   width: 1100px;
   height: 293px;
+  padding: 50px;
 }
 
 .main {
@@ -32,6 +33,7 @@
 
 .header__links-list-item_no-bullit {
   text-decoration: none;
+  list-style-type: none;
 }
 
 .header__logo {
@@ -54,13 +56,84 @@
 }
 
 .cover {
+  display: flex;
   background-image: url("../images/cover.jpg");
+  background-size: cover;
+  background-position: center;
   width: 1100px;
   min-height: 757px;
+  padding: 50px;
+  flex-direction: column;
+  position: relative;
+}
+
+.button{
+  font-family: inherit;
+  font-weight: 400;
+  font-size: 22px;
+  line-height: 100%;
+  letter-spacing: 0;
+  text-transform: uppercase;
+  background-color: transparent;
+  color: #ffffff;
+  border: 1px solid #ffffff;
+  padding: 12px 32px;
 }
 
 .description {
+  margin-top: auto;
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 2;
+}
 
+.overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgb(0, 0, 0, 0.5);
+  z-index: 1;
+}
+
+.cover__description-text{
+  font-family: inherit;
+  font-weight: 400;
+  font-size: 22px;
+  text-transform: uppercase;
+  background-color: transparent;
+  color: #ffffff;
+  word-spacing: 90%;
+}
+
+.cover__title {
+  font-weight: bold;
+  font-size: 100px;
+  letter-spacing: 30%;
+  text-transform: uppercase;
+  color: white;
+  z-index: 2;
+  padding-top: 115px;
+}
+
+.letter-spacing-extended {
+  letter-spacing: 30px;
+}
+
+.no-letter-spacing {
+  letter-spacing: 0px;
+}
+
+.aligned-text {
+  display: block;
+}
+
+.aligned-text_center {
+  text-align: center;
+}
+
+.aligned-text_right {
+  text-align: end;
 }
 
 .lots {
